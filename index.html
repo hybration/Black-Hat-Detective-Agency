@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Black Hat Detective Agency</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header>
+        <div class="logo">BLACK HAT</div>
+
+        <!-- Hamburger -->
+        <input type="checkbox" id="nav-toggle">
+        <label for="nav-toggle" class="hamburger">&#9776;</label>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#cases">Cases</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Report Case</a>
+        </nav>
+    </header>
+
+    <!-- ===================== HERO SECTION ===================== -->
+    <section class="hero" id="home">
+        <div class="overlay"></div>
+        <h1 class="typing">Black Hat Detective Agency</h1>
+        <p class="tagline">"Where every clue tells a story…" </p>
+    </section>
+
+
+    <!-- ===================== ABOUT SECTION ===================== -->
+    <section class="about" id="about">
+        <h2>About the Investigator</h2>
+        <p>
+            I am a private investigator specializing in surveillance, digital tracing,
+            undercover operations, and crime-scene analysis.  
+            With sharp intuition and a relentless pursuit of truth, I uncover the clues others overlook.
+        </p>
+        <div class="skills">
+            <div class="skill-card">Surveillance</div>
+            <div class="skill-card">Cyber Tracing</div>
+            <div class="skill-card">Forensic Reading</div>
+            <div class="skill-card">Undercover Ops</div>
+        </div>
+    </section>
+
+
+    <!-- ===================== CASE FILES SECTION ===================== -->
+    <section class="cases" id="cases">
+        <h2>Case Files</h2>
+
+        <div class="case-container">
+            <div class="case-card">
+                <h3>Case #101: Missing Briefcase</h3>
+                <p>A briefcase containing classified documents vanished from a hotel lobby.</p>
+            </div>
+
+            <div class="case-card">
+                <h3>Case #088: Stolen Identity</h3>
+                <p>A complex cyber crime involving digital impersonation and bank fraud.</p>
+            </div>
+
+            <div class="case-card">
+                <h3>Case #072: Nighttime Break-In</h3>
+                <p>A suspect broke into a warehouse without leaving footprints behind.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===================== GALLERY SECTION ===================== -->
+    <section class="gallery" id="gallery">
+        <h2>Crime Scene Gallery</h2>
+
+        <div class="gallery-grid">
+            <img src="./Images/crime scene.png" alt="Crime Scene">
+            <img src="./Images/detective work.png" alt="Detective Work">
+            <img src="./Images/evidence.png" alt="Evidence">
+            <img src="./Images/investigation board.png" alt="Investigation Board">
+        </div>
+    </section>
+
+
+    <!-- ===================== CONTACT SECTION ===================== -->
+    <section class="contact" id="contact">
+        <h2>Report a Case</h2>
+
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="text" placeholder="Suspect Name (optional)">
+            <textarea placeholder="Describe the case…" required></textarea>
+            <button>Submit Report</button>
+        </form>
+    </section>
+
+</body>
+</html>
